@@ -1,0 +1,7 @@
+$ python ex5_radio_buttons.py
+
+Radio options found: ['Male', 'Female', 'Other']
+After selecting Male:  {'Male': True, 'Female': False, 'Other': False} | selected count = 1
+After selecting Female: {'Male': False, 'Female': True, 'Other': False} | selected count = 1
+Only one option selected in the group: PASS
+Screenshot saved: task-03-radio-buttons.png

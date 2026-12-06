@@ -1,0 +1,7 @@
+$ python ex6_dropdown_selection.py
+
+Available options: ['Red', 'Blue', 'Green', 'Yellow', 'Purple', 'Black', 'White', 'Voilet', 'Indigo', 'Magenta', 'Aqua']
+select_by_visible_text('Blue') -> Blue
+select_by_index(3)             -> Yellow
+select_by_value('5')           -> Black
+Screenshot saved: task-04-dropdown.png

@@ -1,0 +1,5 @@
+$ python three_website_screenshots.py
+
+Wikipedia                                -> saved task-01-wikipedia.png
+Welcome to Python.org                    -> saved task-01-python.png
+GitHub · Change is constant. GitHub keep -> saved task-01-github.png

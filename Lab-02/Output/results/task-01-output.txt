@@ -1,0 +1,38 @@
+$ python basic_locators.py
+
+By.ID         -> placeholder: Full Name
+Traceback (most recent call last):
+  File "C:\Users\LAP HEA\Downloads\Software-Quality-Engineering-Labs (Laiba)\Software-Quality-Engineering-Labs\Lab-02\Tasks\Task-01\basic_locators.py", line 44, in <module>
+    by_class = driver.find_element(By.CLASS_NAME, "main-header")
+  File "C:\Users\LAP HEA\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\remote\webdriver.py", line 1011, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LAP HEA\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\LAP HEA\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":".main-header"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff646e62c85]
+	(No symbol) [0x7ff646d64b20]
+	(No symbol) [0x7ff646bd4313]
+	(No symbol) [0x7ff6473dfb11]
+	(No symbol) [0x7ff6473dfd6c]
+	(No symbol) [0x7ff64740e117]
+	(No symbol) [0x7ff646c08551]
+	(No symbol) [0x7ff646bed3f1]
+	(No symbol) [0x7ff646bee723]
+	(No symbol) [0x7ff6472c6cdf]
+	(No symbol) [0x7ff6472e83b8]
+	(No symbol) [0x7ff6472dca88]
+	(No symbol) [0x7ff646f8aede]
+	(No symbol) [0x7ff646d74003]
+	(No symbol) [0x7ff646d6ebd4]
+	(No symbol) [0x7ff646d6ed64]
+	(No symbol) [0x7ff646d5796c]
+	(No symbol) [0x7ff9833bdda7]
+	(No symbol) [0x7ff984119c5c]
+

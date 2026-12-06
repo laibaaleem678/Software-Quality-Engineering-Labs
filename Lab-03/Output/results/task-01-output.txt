@@ -1,0 +1,9 @@
+$ python ex3_registration_form_basics.py
+
+Verification:
+  firstName  expected='Ali'                    actual='Ali'                    PASS
+  lastName   expected='Khan'                   actual='Khan'                   PASS
+  userEmail  expected='ali.khan@example.com'   actual='ali.khan@example.com'   PASS
+  userNumber expected='3001234567'             actual='3001234567'             PASS
+  Gender 'Male' selected: True PASS
+Screenshot saved: task-01-registration-form.png

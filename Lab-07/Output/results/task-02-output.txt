@@ -1,0 +1,6 @@
+$ python task20_phone_no_alphabets.py
+
+input='abcdefghij'   accepted=False expected=False PASS  msg='Please match the requested format.'
+input='300abc4567'   accepted=False expected=False PASS  msg='Please match the requested format.'
+input='3001234567'   accepted=True  expected=True  PASS  msg=''
+Screenshot saved: task-02-phone-letters.png

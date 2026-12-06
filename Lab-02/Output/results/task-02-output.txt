@@ -1,0 +1,7 @@
+$ python xpath_css_locators.py
+
+XPath -> email placeholder: name@example.com
+CSS   -> address placeholder: Current Address
+XPath (text) -> button text: Submit
+CSS   -> labels found: ['Full Name', 'Email', 'Current Address', 'Permanent Address']
+Screenshot saved: task-02-xpath-css.png

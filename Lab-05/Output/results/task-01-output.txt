@@ -1,0 +1,7 @@
+$ python explicit_wait_dynamic_buttons.py
+
+[enableAfter]  clickable after 7.5s -> clicked
+[colorChange]  class before: mt-4 text-danger btn btn-primary
+[colorChange]  class after : mt-4 text-danger btn btn-primary -> clicked
+[visibleAfter] visible after 7.6s -> clicked
+Screenshot saved: task-01-dynamic-buttons.png

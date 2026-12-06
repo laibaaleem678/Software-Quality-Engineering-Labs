@@ -1,0 +1,11 @@
+$ python handle_all_alerts.py
+
+[Simple alert]  text: You clicked a button
+[Simple alert]  accepted (OK)
+[Timer alert]   text: This alert appeared after 5 seconds
+[Timer alert]   accepted (OK)
+[Confirm]       text: Do you confirm action?
+[Confirm]       page result: You selected Ok
+[Prompt]        text: Please enter your name
+[Prompt]        page result: You entered Selenium Tester
+Screenshot saved: task-01-all-alerts.png

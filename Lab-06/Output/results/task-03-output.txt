@@ -1,0 +1,22 @@
+$ python screenshot_on_failure_test.py
+
+
+[FAILED] screenshot saved: task-03-failure_test_wrong_title_20261206_195149.png
+test_google_title (__main__.ScreenshotOnFailureTest.test_google_title) ... ok
+test_wrong_title (__main__.ScreenshotOnFailureTest.test_wrong_title) ... FAIL
+
+======================================================================
+FAIL: test_wrong_title (__main__.ScreenshotOnFailureTest.test_wrong_title)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\LAP HEA\Downloads\Software-Quality-Engineering-Labs (Laiba)\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\screenshot_on_failure_test.py", line 44, in wrapper
+    return test_method(self, *args, **kwargs)
+  File "C:\Users\LAP HEA\Downloads\Software-Quality-Engineering-Labs (Laiba)\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\screenshot_on_failure_test.py", line 67, in test_wrong_title
+    self.assertIn("Yahoo", self.driver.title)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Yahoo' not found in 'Wikipedia'
+
+----------------------------------------------------------------------
+Ran 2 tests in 7.737s
+
+FAILED (failures=1)

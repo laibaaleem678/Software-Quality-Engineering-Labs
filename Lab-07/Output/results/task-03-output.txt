@@ -1,0 +1,7 @@
+$ python task21_password_mismatch.py
+
+Mismatch case -> error: 'Passwords do not match' | border: rgb(255, 0, 0)
+   PASS
+Match case    -> success: 'Registration successful' | error: ''
+   PASS
+Screenshots saved: task-03-password-mismatch.png, task-03-password-match.png

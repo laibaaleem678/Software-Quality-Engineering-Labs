@@ -1,0 +1,6 @@
+$ python confirm_dismiss_result.py
+
+Confirm text: Do you confirm action?
+Page result : You selected Cancel
+Verification: PASS
+Screenshot saved: task-02-confirm-dismissed.png

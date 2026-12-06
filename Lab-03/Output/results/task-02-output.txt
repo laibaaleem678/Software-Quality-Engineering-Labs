@@ -1,0 +1,6 @@
+$ python ex4_checkbox_state.py
+
+Initial state           : False
+After first click       : True PASS
+After second click      : False PASS (back to original)
+Screenshot saved: task-02-checkbox-checked.png

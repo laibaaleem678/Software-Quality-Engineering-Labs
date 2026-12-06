@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration - Password Confirmation</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 420px; margin: 40px auto; }
+  label { display: block; margin-top: 12px; }
+  input { width: 100%; padding: 8px; box-sizing: border-box; }
+  .invalid { border: 2px solid red; }
+  #error { color: red; margin-top: 10px; min-height: 20px; }
+  #success { color: green; margin-top: 10px; }
+  button { margin-top: 16px; padding: 8px 20px; }
+</style>
+</head>
+<body>
+  <h2>Create Account</h2>
+  <form id="regForm">
+    <label for="username">Username</label>
+    <input id="username" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" required minlength="6">
+    <label for="confirmPassword">Confirm Password</label>
+    <input id="confirmPassword" type="password" required>
+    <button id="submit" type="submit">Register</button>
+    <div id="error"></div>
+    <div id="success"></div>
+  </form>
+<script>
+  document.getElementById('regForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var p = document.getElementById('password');
+    var c = document.getElementById('confirmPassword');
+    var err = document.getElementById('error');
+    var ok = document.getElementById('success');
+    err.textContent = ''; ok.textContent = ''; c.classList.remove('invalid');
+    if (p.value !== c.value) {
+      err.textContent = 'Passwords do not match';
+      c.classList.add('invalid');
+      return;
+    }
+    ok.textContent = 'Registration successful';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+$ python task19_required_fields_empty.py
+
+firstName   valid=False border=rgb(220, 53, 69)       message='Please fill out this field.'
+            -> PASS (rejected)
+lastName    valid=False border=rgb(220, 53, 69)       message='Please fill out this field.'
+            -> PASS (rejected)
+userNumber  valid=False border=rgb(220, 53, 69)       message='Please fill out this field.'
+            -> PASS (rejected)
+gender      valid= False -> PASS (rejected)
+Form submitted? NO (PASS - form blocked)
+Screenshot saved: task-01-required-fields-empty.png

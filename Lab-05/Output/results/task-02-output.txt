@@ -1,0 +1,10 @@
+$ python implicit_vs_explicit_timing.py
+
+Implicit wait : element found in 5.04s  (displayed=True)
+Explicit wait : element visible in 5.18s (displayed=True)
+
+Comparison:
+ - Implicit wait is global: it only polls until the element EXISTS in the DOM.
+ - Explicit wait targets one condition (here: visibility) and is more precise.
+ - Difference observed: 0.14s
+Screenshot saved: task-02-wait-comparison.png

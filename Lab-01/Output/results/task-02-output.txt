@@ -1,0 +1,8 @@
+$ python browser_navigation.py
+
+1. Opened : Wikipedia
+2. Opened : Welcome to Python.org
+3. Back   : Wikipedia
+4. Forward: Welcome to Python.org
+5. Refresh: Welcome to Python.org
+Screenshot saved: task-02-navigation.png

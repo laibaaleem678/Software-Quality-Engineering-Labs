@@ -1,0 +1,6 @@
+$ python prompt_enter_name.py
+
+Prompt message: Please enter your name
+Page response : You entered Laiba Aleem
+Verification  : PASS
+Screenshot saved: task-03-prompt-name.png

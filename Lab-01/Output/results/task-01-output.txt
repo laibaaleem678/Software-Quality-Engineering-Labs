@@ -1,0 +1,6 @@
+$ python launch_and_navigate.py
+
+Page title : Google
+Current URL: https://www.google.com/
+Screenshot saved: task-01-google-home.png
+Browser closed.
